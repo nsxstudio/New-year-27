@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>New-year-27 — NSX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <pre id="code"></pre>
+  <div id="mark">NSX</div>
+
+  <div id="bar">
+    <div id="scrub" aria-label="Timeline">
+      <div><span id="fill"></span></div>
+    </div>
+    <div class="row">
+      <button id="replayBtn">Replay</button>
+      <button id="codeBtn">Code</button>
+      <label>
+        To
+        <input id="name" maxlength="16" placeholder="Type name...">
+      </label>
+    </div>
+    <div class="row">
+      <button id="share">Share</button>
+      <button id="save">Save</button>
+      <button id="hide" aria-label="Hide UI">👁</button>
+    </div>
+  </div>
+
+  <button id="pill">Create Yours</button>
+  <div id="toast">Link Copied!</div>
+
+  <script src="shaders.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
